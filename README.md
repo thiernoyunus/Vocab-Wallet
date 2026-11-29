@@ -1,65 +1,29 @@
-<p align="center">
-  <img src=".github/assets/logo.png" width="112" alt="Vocab Wallet logo" />
-</p>
+<p align="center"><img src="docs/images/icon.png" width="112" alt="Vocab Wallet app icon"></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://shieldcn.dev/header/gradient.svg?title=Vocab+Wallet&subtitle=Learn+Arabic+vocabulary+with+flashcards&logo=react&mode=dark" />
-    <img alt="Vocab Wallet" src="https://shieldcn.dev/header/gradient.svg?title=Vocab+Wallet&subtitle=Learn+Arabic+vocabulary+with+flashcards&logo=react&mode=light" />
-  </picture>
-</p>
+<h1 align="center">Vocab Wallet</h1>
 
-<p align="center">
-  <a href="https://react.dev"><img alt="React + TypeScript" src="https://shieldcn.dev/badge/React-TypeScript-61DAFB.svg?logo=react&variant=secondary" /></a>
-  <a href="https://vitejs.dev/"><img alt="Vite" src="https://shieldcn.dev/badge/Built_with-Vite-646CFF.svg?logo=vite&variant=secondary" /></a>
-  <a href="https://github.com/thiernoyunus/Vocab-Wallet/commits"><img alt="Last commit" src="https://shieldcn.dev/github/last-commit/thiernoyunus/Vocab-Wallet.svg?variant=secondary" /></a>
-  <a href="https://github.com/thiernoyunus/Vocab-Wallet"><img alt="Stars" src="https://shieldcn.dev/github/stars/thiernoyunus/Vocab-Wallet.svg?variant=secondary" /></a>
-</p>
+<p align="center"><strong>Learn Arabic words with short quizzes.</strong></p>
 
-Vocab Wallet is a small single page application for learning Arabic vocabulary. The project was generated from a Magic Patterns design and built with [Vite](https://vitejs.dev/), React and TypeScript.
+<p align="center">Free · runs in your browser</p>
 
-The app contains a set of short lessons and lets you review the words using flashcards. It keeps track of your progress in local storage and provides simple statistics about cards reviewed each day. A searchable dictionary view is also included so you can quickly look up words and jump back to the lesson they belong to.
+![Vocab Wallet quiz asking which Arabic word means "Family", with four answers to tap](docs/images/quiz.jpg)
 
-## Development
+## Learn a little each day
 
-1. Install dependencies
+Pick a short lesson like Greetings or Family, then tap the right Arabic word for each English one. You earn points for correct answers and lose a heart for wrong ones, so you want to keep your streak going.
 
-   ```bash
-   npm install
-   ```
+## Look up any word
 
-2. Start the development server
+The dictionary lets you search every word and jump straight back to the lesson it came from. Stats show how many words you reviewed each day, and the rank page shows how you compare.
 
-   ```bash
-   npm run dev
-   ```
+## Your progress stays with you
 
-   The app will be available at `http://localhost:5173` by default.
+Everything is saved in your own browser. Nothing is uploaded and there is no account.
 
-3. Run the unit tests
+## Get started
 
-   ```bash
-   npm test
-   ```
+Run the app on your computer (see below) and open the address it prints, usually `http://localhost:5173`.
 
-## Building for production
+## Build it yourself
 
-To create an optimized production build run:
-
-```bash
-npm run build
-```
-
-You can preview the built files locally with:
-
-```bash
-npm run preview
-```
-
-## Project structure
-
-- `src/components` – React components for the lessons, review flow, stats and dictionary
-- `src/utils` – helper utilities such as statistics tracking
-- `src/__tests__` – sample tests using [Vitest](https://vitest.dev)
-
-Feel free to adapt the code for your own vocabulary lists or other languages. Enjoy!
+Run `npm install`, then `npm run dev`. `npm test` checks the app, and `npm run build` makes the finished site.
